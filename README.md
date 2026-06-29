@@ -36,15 +36,15 @@ The .NET MAUI Scheduler supports displaying the Scheduler component from right t
 
 [View Demos](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) 
 
-[Community Forums](https://www.syncfusion.com/forums/maui?control=sfscheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
+[Community Forums](https://www.syncfusion.com/forums/maui?control=sfscheduler)
 
-[Suggest a feature or report a bug](https://www.syncfusion.com/feedback/maui?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
+[Suggest a feature or report a bug](https://www.syncfusion.com/feedback/maui)
 
 [Knowledge Base](https://support.syncfusion.com/kb/cross-platforms/category/76?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
 
 ## About Syncfusion .NET MAUI Controls
 
-Syncfusion's [.NET MAUI UI Controls](https://www.syncfusion.com/maui-controls/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) library is the only suite that you will ever need to build an application since it contains over 100 high-performance, lightweight, modular, and responsive UI controls in a single package. In addition to Scheduler, we provide popular .NET MAUI Controls such as [DataGrid](https://www.syncfusion.com/maui-controls/maui-datagrid?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), and [ListView](https://www.syncfusion.com/maui-controls/maui-listview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
+Syncfusion's [.NET MAUI UI Controls](https://www.syncfusion.com/maui-controls/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) library is the only suite that you will ever need to build an application since it contains over 100 high-performance, lightweight, modular, and responsive UI controls in a single package. In addition to Scheduler, we provide popular .NET MAUI Controls such as [DataGrid](https://www.syncfusion.com/maui-controls/maui-datagrid?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [ListView](https://www.syncfusion.com/maui-controls/maui-listview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), and [AI Assistview](https://www.syncfusion.com/maui-controls/maui-ai-assistview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
 
 ## About Syncfusion
 
