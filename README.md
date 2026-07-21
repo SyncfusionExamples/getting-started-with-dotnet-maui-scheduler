@@ -1,6 +1,6 @@
 # Getting Started with the .NET MAUI Scheduler Control
 
-The [.NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) has nine built-in configurable view modes that provide basic functionality for scheduling, managing, and representing appointments efficiently. A quick start .NET MAUI project that shows how to create and configure the Syncfusion MAUI Scheduler to a .NET MAUI app. This project also includes a code snippet to add simple appointments to the Scheduler; change the default date, view, today’s date highlight color; and display week numbers. 
+The [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) has nine built-in configurable view modes that provide basic functionality for scheduling, managing, and representing appointments efficiently. A quick start .NET MAUI project that shows how to create and configure the Syncfusion MAUI Scheduler to a .NET MAUI app. This project also includes a code snippet to add simple appointments to the Scheduler; change the default date, view, today’s date highlight color; and display week numbers. 
 
 ## Project pre-requisites
 
@@ -26,9 +26,9 @@ The .NET MAUI Scheduler supports displaying the Scheduler component from right t
 
 ## Related Links
 
-[Learn More about .NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
+[Learn More about .NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
 
-[Download Free Trial](https://www.syncfusion.com/downloads/maui?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) 
+[Download Free Trial](https://www.syncfusion.com/downloads/scheduler-sdk?tag=es-ft-maui-scheduler-banner) 
 
 [Pricing](https://www.syncfusion.com/sales/pricing?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) 
 
@@ -44,7 +44,7 @@ The .NET MAUI Scheduler supports displaying the Scheduler component from right t
 
 ## About Syncfusion .NET MAUI Controls
 
-Syncfusion's [.NET MAUI UI Controls](https://www.syncfusion.com/maui-controls/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) library is the only suite that you will ever need to build an application since it contains over 100 high-performance, lightweight, modular, and responsive UI controls in a single package. In addition to Scheduler, we provide popular .NET MAUI Controls such as [DataGrid](https://www.syncfusion.com/maui-controls/maui-datagrid?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [ListView](https://www.syncfusion.com/maui-controls/maui-listview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), and [AI Assistview](https://www.syncfusion.com/maui-controls/maui-ai-assistview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
+Syncfusion's [.NET MAUI UI Controls](https://www.syncfusion.com/scheduler-sdk/maui-scheduler?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples) library is the only suite that you will ever need to build an application since it contains over 100 high-performance, lightweight, modular, and responsive UI controls in a single package. In addition to Scheduler, we provide popular .NET MAUI Controls such as [DataGrid](https://www.syncfusion.com/maui-controls/maui-datagrid?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), [ListView](https://www.syncfusion.com/maui-controls/maui-listview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples), and [AI Assistview](https://www.syncfusion.com/maui-controls/maui-ai-assistview?utm_source=github&utm_medium=listing&utm_campaign=maui-scheduler-github-samples)
 
 ## About Syncfusion
 
